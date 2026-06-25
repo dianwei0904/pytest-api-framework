@@ -5,7 +5,11 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
+    "certifi==2025.6.15",
+    "charset-normalizer==3.4.2",
+    "idna==3.10",
     "pytest==8.3.5",
-    "python-dotenv>=1.2.1",
-    "requests>=2.32.5",
+    "python-dotenv==1.2.1",
+    "requests==2.32.5",
+    "urllib3==2.5.0",
 ]
